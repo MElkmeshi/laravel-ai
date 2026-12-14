@@ -1,0 +1,12 @@
+{
+  "ports": "laravel/ai",
+  "parity": "partial",
+  "missing": [
+    "anyOf types in tool and structured-output JSON schemas",
+    "Provider tool calls and replay blocks stored in conversation history",
+    "Bedrock S3 document attachments",
+    "Bedrock AWS credentials from SSO, web identity, ECS or instance metadata (IMDS)",
+    "AWS SDK automatic retries for Bedrock",
+    "Stored message IDs in the AG-UI RUN_FINISHED event"
+  ]
+}
